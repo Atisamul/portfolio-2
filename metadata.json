@@ -1,0 +1,6 @@
+{
+  "name": "ATISAM-UL-HAQ -- 3D Creator",
+  "description": "Portfolio of ATISAM-UL-HAQ — 3D Creator & Web Developer showcasing 3D works, projects, and digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
